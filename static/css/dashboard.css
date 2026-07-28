@@ -1,0 +1,393 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#07111f;
+    color:white;
+}
+
+.dashboard-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 50px;
+
+    background:#0d1b2a;
+
+    border-bottom:1px solid #13304f;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:60px;
+
+}
+
+.logo h2{
+
+    color:#00d4ff;
+
+}
+
+.user-info{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+.logout-btn{
+
+    background:#00d4ff;
+    color:#07111f;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.dashboard{
+
+    width:90%;
+    max-width:1300px;
+
+    margin:40px auto;
+
+}
+
+.welcome{
+
+    margin-bottom:40px;
+
+}
+
+.welcome h1{
+
+    color:#00d4ff;
+
+    margin-bottom:10px;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:50px;
+
+}
+
+.card{
+
+    background:#102238;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    border:1px solid #1f4268;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px rgba(0,212,255,.25);
+
+}
+
+.card h2{
+
+    font-size:42px;
+
+    color:#00d4ff;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#b8c7d9;
+
+    font-size:15px;
+
+}
+
+
+/* TABLA DE ALERTAS */
+
+.alerts{
+
+    background:#102238;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    border:1px solid #1f4268;
+
+}
+
+
+.alerts h2{
+
+    color:#00d4ff;
+
+    margin-bottom:25px;
+
+}
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+thead{
+
+    background:#0d1b2a;
+
+}
+
+
+th{
+
+    padding:15px;
+
+    text-align:left;
+
+    color:#00d4ff;
+
+}
+
+
+td{
+
+    padding:15px;
+
+    border-bottom:1px solid #1f4268;
+
+    color:#dce6f2;
+
+}
+
+
+tr:hover{
+
+    background:#132c46;
+
+}
+
+
+
+/* ESTADOS DE ALERTAS */
+
+
+.status{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
+
+
+.critical{
+
+    background:#ff1744;
+
+    color:white;
+
+}
+
+
+.warning{
+
+    background:#ff9800;
+
+    color:white;
+
+}
+
+
+.safe{
+
+    background:#00c853;
+
+    color:white;
+
+}
+
+
+
+/* BOTONES DEL DASHBOARD */
+
+
+.action-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    background:#00d4ff;
+
+    color:#07111f;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+.action-btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* RESPONSIVE CELULAR */
+
+
+@media(max-width:900px){
+
+
+    .dashboard-header{
+
+        padding:20px;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+    .dashboard{
+
+        width:95%;
+
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+    .dashboard-header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        text-align:center;
+
+    }
+
+
+    .logo img{
+
+        width:50px;
+
+    }
+
+
+    .user-info{
+
+        flex-direction:column;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .card h2{
+
+        font-size:35px;
+
+    }
+
+
+    .alerts{
+
+        padding:20px;
+
+        overflow-x:auto;
+
+    }
+
+
+    table{
+
+        min-width:650px;
+
+    }
+
+
+}

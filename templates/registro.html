@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registro | CyberShield AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="login-container">
+
+    <div class="login-left">
+
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="CyberShield AI">
+
+        <h1>CyberShield AI</h1>
+
+        <p>
+
+            Crea tu cuenta para acceder al Dashboard de Seguridad y comenzar a proteger tu infraestructura con Inteligencia Artificial.
+
+        </p>
+
+    </div>
+
+    <div class="login-right">
+
+        <h2>Crear cuenta</h2>
+
+        <p>Completa el formulario para registrarte.</p>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for mensaje in messages %}
+                    <p style="color:#00d4ff;">{{ mensaje }}</p>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form method="POST">
+
+            <div class="input-group">
+
+                <label>Nombre</label>
+
+                <input
+                    type="text"
+                    name="nombre"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Correo</label>
+
+                <input
+                    type="email"
+                    name="correo"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Contraseña</label>
+
+                <input
+                    type="password"
+                    name="password"
+                    required>
+
+            </div>
+
+            <button class="btn-login" type="submit">
+
+                Registrarme
+
+            </button>
+
+        </form>
+
+        <div class="extra-links">
+
+            <a href="{{ url_for('login') }}">
+
+                Ya tengo una cuenta
+
+            </a>
+
+            <a href="{{ url_for('inicio') }}">
+
+                Volver al inicio
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

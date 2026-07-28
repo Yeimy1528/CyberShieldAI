@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberShield AI | Protección Inteligente</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+HEADER
+===========================-->
+
+<header>
+
+    <a href="{{ url_for('inicio') }}" class="logo">
+
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="CyberShield AI">
+
+        <h1>CyberShield AI</h1>
+
+    </a>
+
+    <div class="menu-toggle" id="menu-toggle">
+
+        ☰
+
+    </div>
+
+    <nav id="nav-menu">
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#servicios">Servicios</a>
+
+        <a href="#dashboard">Dashboard</a>
+
+        <a href="#contacto">Contacto</a>
+
+        <a href="{{ url_for('login') }}" class="login-btn">
+
+            Iniciar sesión
+
+        </a>
+
+    </nav>
+
+</header>
+
+<!--==========================
+HERO
+===========================-->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-text">
+
+        <span class="tag">
+
+            IA + Ciberseguridad
+
+        </span>
+
+        <h1>
+
+            Protege tu empresa con Inteligencia Artificial
+
+        </h1>
+
+        <p>
+
+            CyberShield AI detecta amenazas, analiza comportamientos sospechosos y protege tu infraestructura digital utilizando inteligencia artificial en tiempo real.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#contacto" class="btn-primary">
+
+                Solicitar Demo
+
+            </a>
+
+            <a href="#servicios" class="btn-secondary">
+
+                Ver Servicios
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="shield">
+
+            🛡️
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==========================
+ESTADÍSTICAS
+===========================-->
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h2>99.9%</h2>
+        <p>Detección de amenazas</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>24/7</h2>
+        <p>Monitoreo continuo</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>+500</h2>
+        <p>Ataques bloqueados</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>IA</h2>
+        <p>Análisis Inteligente</p>
+    </div>
+
+</section>
+
+<!--==========================
+SERVICIOS
+===========================-->
+
+<section class="services" id="servicios">
+
+    <h2>Nuestros Servicios</h2>
+
+    <p class="subtitle">
+        Soluciones inteligentes para proteger empresas de cualquier tamaño.
+    </p>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <div class="icon">🤖</div>
+
+            <h3>Detección con IA</h3>
+
+            <p>
+                Analizamos el comportamiento de la red para identificar amenazas
+                antes de que se conviertan en incidentes.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <div class="icon">🛡️</div>
+
+            <h3>Protección 24/7</h3>
+
+            <p>
+                Monitoreo constante de servidores, equipos y dispositivos
+                empresariales.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <div class="icon">📊</div>
+
+            <h3>Análisis Predictivo</h3>
+
+            <p>
+                La inteligencia artificial detecta patrones sospechosos y
+                anticipa posibles ataques.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <div class="icon">🔒</div>
+
+            <h3>Seguridad Empresarial</h3>
+
+            <p>
+                Protección integral para pequeñas, medianas y grandes empresas.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==========================
+DASHBOARD
+===========================-->
+
+<section class="services" id="dashboard">
+
+    <h2>Dashboard Inteligente</h2>
+
+    <p class="subtitle">
+        Visualiza toda la información de seguridad desde un único panel.
+    </p>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <div class="icon">📈</div>
+
+            <h3>Estadísticas</h3>
+
+            <p>
+                Consulta amenazas detectadas, eventos recientes y rendimiento.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <div class="icon">⚠️</div>
+
+            <h3>Alertas</h3>
+
+            <p>
+                Recibe notificaciones en tiempo real cuando se detecte un riesgo.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <div class="icon">🌐</div>
+
+            <h3>Red Empresarial</h3>
+
+            <p>
+                Supervisa todos los equipos conectados desde un mismo panel.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==========================
+CONTACTO
+===========================-->
+
+<section class="contact" id="contacto">
+
+    <h2>¿Listo para proteger tu empresa?</h2>
+
+    <p>
+        Solicita una demostración de CyberShield AI y descubre cómo la
+        inteligencia artificial puede fortalecer la seguridad de tu organización.
+    </p>
+
+    <br><br>
+
+    <a href="{{ url_for('login') }}" class="btn-primary">
+
+        Comenzar Ahora
+
+    </a>
+
+</section>
+
+<!--==========================
+FOOTER
+===========================-->
+
+<footer>
+
+    <h2>CyberShield AI</h2>
+
+    <p>
+
+        © 2026 CyberShield AI - Todos los derechos reservados.
+
+    </p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
+
+/*==========================
+ANIMACIONES
+==========================*/
+
+.service-card,
+.stat-card,
+.hero-text,
+.hero-image{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================
+SCROLLBAR
+==========================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#08111f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00d4ff;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#00b7db;
+
+}
+
+/*==========================
+SELECCIÓN DE TEXTO
+==========================*/
+
+::selection{
+
+    background:#00d4ff;
+
+    color:#05101f;
+
+}
+
+/*==========================
+EFECTOS
+==========================*/
+
+.service-card:hover .icon{
+
+    transform:scale(1.15);
+
+    transition:.3s;
+
+}
+
+.hero .shield{
+
+    transition:.5s;
+
+}
+
+.hero .shield:hover{
+
+    transform:scale(1.08);
+
+    filter:drop-shadow(0 0 40px #00d4ff);
+
+}
+
+.btn-primary,
+.btn-secondary,
+.login-btn{
+
+    transition:all .3s ease;
+
+}
+
+.btn-primary:hover,
+.login-btn:hover{
+
+    box-shadow:0 0 20px rgba(0,212,255,.45);
+
+}
+
+.btn-secondary:hover{
+
+    box-shadow:0 0 20px rgba(0,212,255,.25);
+
+}
+
+/*==========================
+FIN
+==========================*/
+
